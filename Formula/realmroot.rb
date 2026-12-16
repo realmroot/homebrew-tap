@@ -5,21 +5,21 @@ class Realmroot < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/realmroot/cli/releases/download/v0.7.1/realmroot_0.7.1_darwin_arm64.tar.gz"
-      sha256 "823547863847cc220243bc8150e70d2903f4d70d976e32d033e17ddf70e08834"
+      url "https://github.com/realmroot/cli/releases/download/v0.7.2/realmroot_0.7.2_darwin_arm64.tar.gz"
+      sha256 "031a1b8d288c28b61704c30d7efdae6ffd7fed958becb108898facccdfc5355e"
     else
-      url "https://github.com/realmroot/cli/releases/download/v0.7.1/realmroot_0.7.1_darwin_amd64.tar.gz"
-      sha256 "23da82b387fe72fd2cd300a0ff9c56fd74bafa100a6728b4bbe64e64bc9328a8"
+      url "https://github.com/realmroot/cli/releases/download/v0.7.2/realmroot_0.7.2_darwin_amd64.tar.gz"
+      sha256 "0d273466e9ce2e22aa834b1c397692fb79482d9b42a3d0ac9e546d67f20c7466"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/realmroot/cli/releases/download/v0.7.1/realmroot_0.7.1_linux_arm64.tar.gz"
-      sha256 "37d099dd0ba87971079648012d665f6d97207174a7e4d8a2b6ca6d0edf353e55"
+      url "https://github.com/realmroot/cli/releases/download/v0.7.2/realmroot_0.7.2_linux_arm64.tar.gz"
+      sha256 "bf426e3184f7cb700d2ab3b2cf781e1aa146c7b5664664beaaa467954eae6c70"
     else
-      url "https://github.com/realmroot/cli/releases/download/v0.7.1/realmroot_0.7.1_linux_amd64.tar.gz"
-      sha256 "48f5ac49bc11575a5c1001835184819297d0d59a6e073e25daef747737e14a27"
+      url "https://github.com/realmroot/cli/releases/download/v0.7.2/realmroot_0.7.2_linux_amd64.tar.gz"
+      sha256 "5db717428ec2b953602fc1eb195c08f5a8cce5f146c23aa03813b4fc9fc49776"
     end
   end
 
